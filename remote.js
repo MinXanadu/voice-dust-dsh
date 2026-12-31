@@ -1,0 +1,12 @@
+import {createRequire} from 'node:module';
+import {pathToFileURL} from 'node:url';
+import {join} from 'node:path';
+import {voiceSpec} from './spec.js';
+const resolve=createRequire(join(process.env.DSH_INSTALL_DIR||join(process.resourcesPath,'app.asar/dsh/node_modules/@deepseek-ai/dsh'),'package.json')).resolve;
+const load=name=>import(pathToFileURL(resolve(name)).href);
+export const protocol=await load('@deepseek-ai/dsh-typert-protocol');
+const {z}=await load('zod');
+export const TYPERT_REMOTE=protocol.createTypertRemoteInfo(voiceSpec(z),z);
+const description='Owner-only on-device dictation';
+export const TYPERT={package:'@local/voice-dust',face:'host',schemas:[],get invocations(){return TYPERT_REMOTE.descriptors},model:{services:[{key:'voiceDust',exportName:'default',summary:description,description,tags:[],members:[{kind:'method',name:'run',signature:'@Remote run(request: string, signal: AbortSignal): Promise<string>',summary:description}],types:[]}],events:[],objects:[]}};
+export default TYPERT_REMOTE;

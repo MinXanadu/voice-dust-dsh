@@ -1,0 +1,5 @@
+data-color="#fafafa"
+data-color="#79eee1"
+data-color="#f2edff"
+data-color="#606269"
+data-color="#b6c1ce" data-base="#e3d6c5"

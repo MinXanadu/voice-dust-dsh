@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Voice Dust",
+    "description": "Enable Voice Input, click the composer microphone and stop to insert a draft. Live mode streams audio to the local DSH host for Mandarin recognition on Apple silicon (macOS 26+, Chinese model required). Native dictation in plugin settings may use cloud services. Disabling restores the native UI.",
+    "detail": "docs/DETAIL.md"
+  }
+}

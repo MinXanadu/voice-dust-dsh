@@ -1,0 +1,61 @@
+{
+  "name": "@local/voice-dust",
+  "version": "3.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./remote": "./remote.js",
+    "./typert": "./remote.js",
+    "./package.json": "./package.json",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./vendor/favicon.png"
+  },
+  "files": [
+    "client.js",
+    "index.js",
+    "remote.js",
+    "spec.js",
+    "bridge.js",
+    "Live.swift",
+    "bin/live",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "vendor/favicon.png",
+    "vendor/LICENSE",
+    "vendor/skills/voice-dust/assets/Roboto-Mono-OFL.txt",
+    "docs",
+    "README.zh-CN.md",
+    "media"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-api-remotes",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "description": "Mandarin dictation and particle waveforms for DeepSeek Harness on Apple silicon.",
+  "author": "MinXanadu",
+  "contributors": [
+    "MinXanadu"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MinXanadu/voice-dust-dsh.git"
+  },
+  "homepage": "https://github.com/MinXanadu/voice-dust-dsh",
+  "engines": {
+    "dsh": "^0.4.1-alpha.1"
+  },
+  "scripts": {
+    "build": "node build.mjs && mkdir -p bin && swiftc -O -target arm64-apple-macosx26.0 -file-compilation-dir . Live.swift -o bin/live",
+    "test": "node --test *.test.mjs"
+  }
+}

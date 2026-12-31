@@ -1,0 +1,4 @@
+- insert:
+    - id: local-voice-dust
+      name: '@local/voice-dust'
+      config: {}

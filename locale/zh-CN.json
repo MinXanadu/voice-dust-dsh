@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Voice Dust 声尘",
+    "description": "启用语音输入后，点击对话框麦克风，停止后将文字插入草稿。默认将音频传给本机 DSH 主机，用 Apple 芯片 Mac 的普通话模型识别（macOS 26+）。在插件设置中可切换到原生听写，可能使用云服务。禁用后恢复原生界面。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
