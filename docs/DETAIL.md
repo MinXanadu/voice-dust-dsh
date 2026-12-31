@@ -1,1 +1,1 @@
-![Aqua particles lift off a sound wave and form strokes](preview.svg)
+![Gold glyphs, dots and tiles assembling recording waveforms](preview.png)

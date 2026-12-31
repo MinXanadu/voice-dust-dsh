@@ -8,9 +8,17 @@
 
 **Voice Dust** · Live Mandarin dictation, right in your composer. [English guide →](README.md)
 
-![Voice Dust · 让声音落在纸上](media/live.gif)
+### 实时听写 · 从声波到文字
 
-*效果示意动图 · 使用合成波形，不含真实录音。*
+![字符、圆点、方块三种金色粒子飞向实时字幕](media/live.gif)
+
+字符随音量堆叠，圆点在波峰闪烁，方块离开波峰后旋转、缩小。录音时点击波形，就能在三种形态间切换。
+
+### 原生听写 · 粒子如何组成波形
+
+![金色粒子在上方逐段拼出录音波形](media/native.gif)
+
+*动图使用插件的粒子绘制代码，配以模拟音量和示例字幕。金色用于展示，实际颜色取决于主题和插件设置。*
 
 ## 开始听写
 

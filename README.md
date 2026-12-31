@@ -8,9 +8,17 @@ Speak Mandarin into the chat composer. Particles rise from the waveform and sett
 
 **声尘** · 普通话实时听写，停止后写入草稿。 [中文安装指南 →](README.zh-CN.md)
 
-![Voice Dust · 让声音落在纸上](media/live.gif)
+### Live dictation · From sound to text
 
-*Illustrated preview · synthetic waveform, no microphone recording.*
+![Gold glyphs, dots and tiles rising toward live captions](media/live.gif)
+
+Glyphs stack with your voice. Dots shimmer at the crest. Tiles turn and shrink as they rise. Click the waveform while recording to switch styles.
+
+### Native dictation · Building the waveform
+
+![Gold particles assembling each stroke of the recording history](media/native.gif)
+
+*Rendered with the plugin’s particle code, synthetic levels and sample captions. Gold is a preview color; the actual color follows your theme and palette.*
 
 ## Start dictating
 
