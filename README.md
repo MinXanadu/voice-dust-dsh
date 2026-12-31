@@ -10,15 +10,15 @@ Speak Mandarin into the chat composer. Particles rise from the waveform and sett
 
 ### Live dictation · From sound to text
 
-![Gold glyphs, dots and tiles rising toward live captions](media/live.gif)
+![Mist-blue and sand glyphs, dots and tiles rising toward live captions](media/live.gif)
 
 Glyphs stack with your voice. Dots shimmer at the crest. Tiles turn and shrink as they rise. Click the waveform while recording to switch styles.
 
 ### Native dictation · Building the waveform
 
-![Gold particles assembling each stroke of the recording history](media/native.gif)
+![Mist-blue and sand particles assembling each stroke of the recording history](media/native.gif)
 
-*Rendered with the plugin’s particle code, synthetic levels and sample captions. Gold is a preview color; the actual color follows your theme and palette.*
+*Rendered with the plugin’s particle code, synthetic levels and sample captions. Choose **Mist & Sand** under **Particle color** in the plugin settings for this look.*
 
 ## Start dictating
 
