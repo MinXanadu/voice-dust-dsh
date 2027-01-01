@@ -1,12 +1,33 @@
-![Voice Dust · 声尘](media/cover.png)
+<p align="center"><a href="https://github.com/MinXanadu/voice-dust-dsh/releases/latest"><img src="media/cover.png" width="100%" alt="声尘"></a></p>
 
-[English](README.md)　/　**简体中文**　 · 　[**下载 Mac 版 ↗**](https://github.com/MinXanadu/voice-dust-dsh/releases/latest/download/Voice-Dust-macOS-arm64.zip)　 · 　[MIT](LICENSE)
+<h3 align="center">复制这段话，发给你的编程助手</h3>
 
-# Voice Dust 声尘 · DeepSeek Harness 插件
+```text
+请按以下仓库帮我安装声尘，检查 Mac、语音输入插件和 Apple 普通话语音模型。
+使用本机实时听写，让我自己确认麦克风权限。
+https://github.com/MinXanadu/voice-dust-dsh
+```
 
-在对话框里说普通话，粒子从声波中升起，逐字落成一句话。停止后，文字会写入草稿，你可以改好再发送。
+<p align="center"><sub>Apple 芯片 · macOS 26+ · 实时识别仅支持普通话</sub></p>
 
-**Voice Dust** · Live Mandarin dictation, right in your composer. [English guide →](README.md)
+<p align="center">
+  <a href="https://github.com/MinXanadu/voice-dust-dsh/stargazers"><img src="https://img.shields.io/github/stars/MinXanadu/voice-dust-dsh" alt="GitHub stars"></a>
+  <a href="https://github.com/MinXanadu/voice-dust-dsh/releases/latest"><img src="https://img.shields.io/github/v/release/MinXanadu/voice-dust-dsh" alt="Release"></a>
+  <img src="https://img.shields.io/badge/macOS-26%2B-blue" alt="macOS 26+">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT"></a>
+</p>
+
+<p align="center">简体中文 | <a href="README.md">English</a> &nbsp; · &nbsp; <strong><a href="https://github.com/MinXanadu/voice-dust-dsh/releases/latest/download/Voice-Dust-macOS-arm64.zip">下载插件</a></strong> &nbsp; · &nbsp; <a href="#开始听写">安装说明</a></p>
+
+<p align="center">如果这个项目对你有帮助，欢迎点亮右上角的 ★ Star。</p>
+
+## 声尘是什么？
+
+声尘让你在 DeepSeek Harness 的输入框里直接说普通话。边说边看字幕，按停止把文字放进草稿，检查后再发送。
+
+说到一半想重来？按 **Esc** 丢弃这次录音。想保留原来的听写服务，也可以只用声尘的粒子波形。
+
+## 两种听写方式
 
 ### 实时听写 · 从声波到文字
 

@@ -1,12 +1,33 @@
-![Voice Dust · 声尘](media/cover.png)
+<p align="center"><a href="https://github.com/MinXanadu/voice-dust-dsh/releases/latest"><img src="media/cover.png" width="100%" alt="Voice Dust"></a></p>
 
-**English**　/　[简体中文](README.zh-CN.md)　 · 　[**Download for Mac ↗**](https://github.com/MinXanadu/voice-dust-dsh/releases/latest/download/Voice-Dust-macOS-arm64.zip)　 · 　[MIT](LICENSE)
+<h3 align="center">Copy this prompt and send it to your coding agent</h3>
 
-# Voice Dust for DeepSeek Harness
+```text
+Help me install Voice Dust from the repository below. Check my Mac, Voice Input and Apple’s Mandarin speech model.
+Use local live dictation and leave microphone permission to me.
+https://github.com/MinXanadu/voice-dust-dsh
+```
 
-Speak Mandarin into the chat composer. Particles rise from the waveform and settle into characters as you speak. Stop to put the transcript in your draft, then edit it before sending.
+<p align="center"><sub>Apple silicon · macOS 26+ · Live recognition supports Mandarin only</sub></p>
 
-**声尘** · 普通话实时听写，停止后写入草稿。 [中文安装指南 →](README.zh-CN.md)
+<p align="center">
+  <a href="https://github.com/MinXanadu/voice-dust-dsh/stargazers"><img src="https://img.shields.io/github/stars/MinXanadu/voice-dust-dsh" alt="GitHub stars"></a>
+  <a href="https://github.com/MinXanadu/voice-dust-dsh/releases/latest"><img src="https://img.shields.io/github/v/release/MinXanadu/voice-dust-dsh" alt="Release"></a>
+  <img src="https://img.shields.io/badge/macOS-26%2B-blue" alt="macOS 26+">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT"></a>
+</p>
+
+<p align="center"><a href="README.zh-CN.md">简体中文</a> | English &nbsp; · &nbsp; <strong><a href="https://github.com/MinXanadu/voice-dust-dsh/releases/latest/download/Voice-Dust-macOS-arm64.zip">Download</a></strong> &nbsp; · &nbsp; <a href="#start-dictating">Setup</a></p>
+
+<p align="center">If you find Voice Dust useful, give it a ★ on GitHub.</p>
+
+## What Voice Dust is
+
+Voice Dust adds live Mandarin captions to the DeepSeek Harness composer. Speak, watch the words appear, then press Stop to put the transcript in your draft. You decide when to send it.
+
+Press **Esc** to discard a take. If you prefer your existing dictation provider, keep it and use Voice Dust for the animated waveform.
+
+## Two ways to dictate
 
 ### Live dictation · From sound to text
 
